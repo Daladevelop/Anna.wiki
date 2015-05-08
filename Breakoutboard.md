@@ -42,7 +42,7 @@ I skruvplintarna
 
 21 
 
-22 Wrist Gul
+22 Shoulder Vit (Wrist Gul)
 
 23 
 
