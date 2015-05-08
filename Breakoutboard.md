@@ -38,7 +38,7 @@ I skruvplintarna
 
 19 Shoulder Gul
 
-20 Shoulder Vit
+20 Wrist Gul
 
 21 
 
