@@ -8,4 +8,7 @@ ARMLOOM SKF		5			4
 
 ARMLOOM SKE		9			12
 
-WRIST			6			7</pre>
+WRIST			6			7
+
+UPDOWNMASTER            11                      13
+</pre>
